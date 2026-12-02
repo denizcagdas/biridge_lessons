@@ -8,3 +8,4 @@ Ankara Briç Spor Kulübü briç atölyesi ders notları (Markdown).
 |---|---|
 | 01 | [Oyun ve Deste Tanıtımı](dersler/01-oyun-ve-deste-tanitimi.md) |
 | 02 | [Elimizi Tanıyalım](dersler/02-elimizi-taniyalim.md) |
+| 03 | [Kontrat Seçimi](dersler/03-kontrat-secimi.md) |
