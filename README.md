@@ -2,6 +2,10 @@
 
 Ankara Briç Spor Kulübü briç atölyesi ders notları (Markdown).
 
+## Genel konuşma akışı
+
+Tüm derslerdeki anlaşmaların tek sayfalık karar akışı: [konusma-akisi.md](konusma-akisi.md)
+
 ## Dersler
 
 | # | Ders |
